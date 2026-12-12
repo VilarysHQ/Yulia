@@ -9,7 +9,7 @@
     "db:migrate": "node scripts/migrate.js",
     "build": "node scripts/verify-build.js",
     "test": "node scripts/run-tests.js",
-    "test:unit": "node --test test/database-target.test.js test/storage-policy.test.js test/error-diagnostics.test.js"
+    "test:unit": "node --test test/database-target.test.js test/storage-policy.test.js test/error-diagnostics.test.js test/build-boundary.test.js"
   },
   "dependencies": {
     "@bioquimica/shared": "workspace:*",
